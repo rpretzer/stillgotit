@@ -10,7 +10,7 @@
   "meta": {
     "siteName": "The Still Got It Collective",
     "tagline": "Cleveland's Premier Retro Dance Parties",
-    "description": "Cleveland's best 80s & 90s dance parties. Join The Still Got It Collective at B-Side Lounge for unforgettable nights of retro music, good vibes, and no pretense. Get tickets, shop exclusive merch, and relive the era.",
+    "description": "Cleveland's premier over-40 retro dance parties — currently on intermission. Browse 30+ nights of photos, founder stories, and dance-floor lore from B-Side Lounge. Dance like you did. Sleep like you should.",
     "keywords": "80s dance party Cleveland, 90s dance party Cleveland, B-Side Lounge events, Cleveland nightlife, Still Got It Collective, retro dance party, Cleveland dance club, 80s night, 90s night, best parties in Cleveland, event planning",
     "ogImage": "https://www.stillgotitcollective.com/assets/images/uploads/chatgpt-image-dec-12-2025-05_54_21-pm.png",
     "ogUrl": "https://www.stillgotitcollective.com"
@@ -28,23 +28,23 @@
     "title": "Checkout"
   },
   "tickets": {
-    "ticketsUrl": "https://ticketscandy.com/e/still-got-it-collective-disco-nights-16432",
-    "ticketsBody": "Still Got It Collective - Cabin Fever. Wed, Feb 26, 2026 • 6–10 PM • B-Side Lounge, Cleveland.",
-    "ticketsLabel": "Get Tickets",
+    "ticketsUrl": "https://www.instagram.com/stillgotitcollective",
+    "ticketsBody": "No parties on the calendar right now — the Collective is taking a little intermission. When the next night is announced, you'll hear it here and on Instagram first.",
+    "ticketsLabel": "Follow on Instagram",
     "squareNote": "Shop our merch at the link above.",
-    "ticketsTitle": "Buy Tickets",
+    "ticketsTitle": "Stay Tuned",
     "squareUrl": "/merch/",
     "squareLabel": "Shop Merch",
-    "ticketsNote": "Hosted by TicketsCandy. Preferred admission available.",
+    "ticketsNote": "Dance like you did. Sleep like you should.",
     "squareTitle": "Rep the Collective",
     "squareBody": "Browse our exclusive merchandise and support The Still Got It Collective."
   },
   "banner": {
-    "emoji": "",
-    "strongText": "Next Event:",
-    "text": "Cabin Fever — Feb 26, 2026 • B-Side Lounge, Cleveland",
-    "ctaLabel": "Get Tickets",
-    "ctaUrl": "https://ticketscandy.com/e/still-got-it-collective-disco-nights-16432"
+    "emoji": "✨",
+    "strongText": "On intermission",
+    "text": "No parties on the calendar — but the stories are just getting started.",
+    "ctaLabel": "Read the stories",
+    "ctaUrl": "#announcements"
   },
   "sections": {
     "announcements": {
@@ -89,11 +89,11 @@
   },
   "hero": {
     "title": "Dance like you did. Sleep like you should.",
-    "tagline": "Maximum fun. Reasonable bedtime.",
+    "tagline": "Taking a little intermission — the stories live on.",
     "imageUrl": "",
-    "proofText": "2.4k+ attendees • 47 photos • Merch drop live",
-    "ctaPrimaryLabel": "Get Tickets",
-    "ctaPrimaryUrl": "https://ticketscandy.com/e/still-got-it-collective-disco-nights-16432",
+    "proofText": "30+ nights • B-Side Lounge • Cleveland",
+    "ctaPrimaryLabel": "Read our stories",
+    "ctaPrimaryUrl": "#announcements",
     "ctaSecondaryLabel": "See the vibe",
     "ctaSecondaryUrl": "#gallery"
   },

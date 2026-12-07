@@ -1,15 +1,25 @@
 {
   "updates": [
     {
+      "title": "Taking an intermission",
+      "date": "2026-10-07",
+      "body": "After 30+ nights at B-Side Lounge, the Collective is taking a little intermission — no parties on the calendar at the moment, sadly. But 30+ parties means 30+ stories, and we intend to tell them all: founder tales, dance-floor legends, and the nights that turned into mythology. Pull up a chair — first story drops soon. And when the music starts again, it may not be in Cleveland — a Charlotte / Waxhaw edition is quietly on the wish list. Nothing booked, nothing promised. Just a wish, out loud.",
+      "ctaLabel": "Our story",
+      "ctaUrl": "/about/",
+      "ctaStyle": "primary",
+      "pinned": true,
+      "alt": "Still Got It Collective — on intermission"
+    },
+    {
       "ctaStyle": "primary",
       "body": "The groove is back. Still Got It Collective is turning up the heat with Disco Nights — an evening of glitter, gold, and whatever you're wearing that makes you feel like the center of the dance floor. B-Side Lounge, April 16, 6–9 PM. Reasonable bedtime guaranteed.",
-      "ctaLabel": "Get Tickets",
+      "ctaLabel": "",
       "alt": "Still Got It Collective Disco Nights poster — April 16 at B-Side Lounge",
       "date": "2026-03-14",
       "title": "Disco Nights — April 16",
-      "pinned": true,
+      "pinned": false,
       "imageUpload": "/assets/images/uploads/DISCO_NIGHTS_POSTER.PNG",
-      "ctaUrl": "https://ticketscandy.com/e/still-got-it-collective-disco-nights-16432"
+      "ctaUrl": ""
     },
     {
       "ctaStyle": "primary",
